@@ -1,8 +1,8 @@
 # RAINBOW RIDGE KART GP
 
-![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
-![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/tululo12/rainbow-ridge-kart-gp/rank.svg)
-![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/tululo12/rainbow-ridge-kart-gp/reward.svg)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/tululo12/rainbow-ridge-kart-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/tululo12/rainbow-ridge-kart-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 A bright, painterly animal kart racer that runs fully offline in the browser.
 Eight big-faced rivals — Foxy the fox, Panda, Ribbit the frog, Miso the cat,
